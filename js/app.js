@@ -1,0 +1,2 @@
+initTheme();
+render(true);
